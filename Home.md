@@ -1,0 +1,1 @@
+Here is some of the documentation for the SoftBASE A/S Oracle 12c Template.
