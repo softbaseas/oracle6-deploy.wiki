@@ -7,7 +7,7 @@ To import the template (sbsv12l6masterv3), the assembly file has to be imported 
 * In Oracle VM Manager, click on "Repositories"
 * Select the desired repository
 * Select "Assemblies"
-* In the menu bar, click "Import VM Assembly" (![Import VM Assembly](images/template-guide1.png))
+* In the menu bar, click "Import VM Assembly" (![Import VM Assembly](/images/template-guide1.png))
 
 A message box will pop up. In the text field, type in the URL to the assembly file ("sbsv12l6masterv3.ova"). Then click "OK". The file is about 50 gigabytes, so it will take a while.
 
