@@ -1,4 +1,4 @@
-# OCFS2 Cluster File System
+## Configuring the Cluster File System
 
 With the system comes a OCFS2 drive. A few nodes has already been configured on the server (can be seen in `/etc/ocfs2/cluster.conf`). These are configured for the SoftBASE environment.
 
