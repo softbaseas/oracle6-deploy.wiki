@@ -4,7 +4,7 @@ This script automatically sets up and configures the server. It also generates v
 
 In short: it is important that port 443 is open from the outside internet to the server, and there must be a public DNS-record pointing to that server in order to get the valid certificate.
 
-### What if I do want to open the server to the internet
+### What if I do want to open the server to the internet?
 
 There are a few solutions. Either you can just use HTTP (no encryption), or use a self generated SSL certificate. Another solution would be to generate the SSL certificate from another server with access to the internet and port 443 forwarded to it with public DNS pointing to it; it would just take a bit more work to automate. It would be a possibility though.
 
