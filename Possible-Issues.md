@@ -1,4 +1,4 @@
-# Possible Issues with the template
+## High CPU Usage
 
 There might be an issue where the CPU usages gets quite high. It can be seen in `top`. This issue regards the process "rwserver". 
 
