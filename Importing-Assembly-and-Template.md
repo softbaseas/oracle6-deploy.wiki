@@ -1,6 +1,4 @@
-# SoftBASE A/S Oracle 12c Template Guide
-
-## Template
+## SBSv12l6MASTERv3
 
 To import the template (sbsv12l6masterv3), the assembly file has to be imported to Oracle VM Manager firstly:
 
